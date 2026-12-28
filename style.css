@@ -319,3 +319,14 @@ ul{margin:0;padding:0;list-style:none}
 .warn strong{display:block;color:var(--ink);font-size:15.5px;margin-bottom:4px}
 .warn p{font-size:14.8px;color:var(--body)}
 @media (max-width:760px){.release{padding:24px}.release-head .btn{min-width:0;width:100%}}
+
+/* ---------- download options ---------- */
+.dl-options{display:grid;grid-template-columns:1.06fr .94fr;gap:22px;align-items:start}
+.release--alt{box-shadow:var(--shadow-sm);border-color:var(--line)}
+.release--alt .btn{background:var(--navy);color:#fff;box-shadow:none}
+.release--alt .btn:hover{background:var(--navy-3);color:#fff}
+.release--alt .release-head{align-items:flex-start}
+.release .btn{min-width:0}
+.release-head .btn{min-width:0}
+.release p.small{font-size:14.5px;color:var(--muted);margin-top:14px}
+@media (max-width:900px){.dl-options{grid-template-columns:1fr}}
