@@ -301,3 +301,21 @@ ul{margin:0;padding:0;list-style:none}
   .brand-name span{display:none}
   .price-card .btn{margin-top:24px}
 }
+
+/* ---------- release / download ---------- */
+.release{background:#fff;border:1px solid var(--line-2);border-radius:var(--radius);padding:36px;box-shadow:var(--shadow-md)}
+.release-head{display:flex;flex-wrap:wrap;gap:26px;align-items:center;justify-content:space-between}
+.release-head h2{font-size:24px;margin-bottom:6px}
+.release-head p{font-size:15.5px;color:var(--body)}
+.release-head .btn{min-width:270px}
+.meta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.meta-row span{background:#f8f3ec;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13.5px;color:#41505f}
+.meta-row span strong{color:var(--ink);font-weight:600}
+.hash{margin-top:20px;background:var(--navy);color:#e9eff6;border-radius:12px;padding:14px 16px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;direction:ltr;text-align:left;word-break:break-all;line-height:1.65}
+.hash em{display:block;font-family:var(--font);direction:rtl;text-align:right;color:#9fb0c3;font-style:normal;font-size:12.5px;margin-bottom:7px}
+.note-line{margin-top:16px;font-size:14px;color:var(--muted)}
+.warn{display:flex;gap:14px;background:#fdf7ef;border:1px solid var(--copper-soft);border-radius:14px;padding:18px 20px;margin-top:20px}
+.warn svg{width:20px;height:20px;color:var(--copper-2);flex:0 0 auto;margin-top:3px}
+.warn strong{display:block;color:var(--ink);font-size:15.5px;margin-bottom:4px}
+.warn p{font-size:14.8px;color:var(--body)}
+@media (max-width:760px){.release{padding:24px}.release-head .btn{min-width:0;width:100%}}
