@@ -224,13 +224,13 @@ ul{margin:0;padding:0;list-style:none}
 .notice p{font-size:15.5px;color:var(--body)}
 
 /* ---------- download page ---------- */
-.download-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:start}
+.download-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:28px;align-items:start}
 .panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:34px;box-shadow:var(--shadow-sm)}
 .panel h2{font-size:22px;margin-bottom:8px}
 .panel h3{font-size:17.5px;margin-top:26px;margin-bottom:8px}
 .panel p{font-size:15.8px}
 .panel .bullets li{font-size:15.5px}
-.ordered{counter-reset:o;display:grid;gap:16px;margin-top:18px}
+.ordered{counter-reset:o;display:grid;gap:16px;margin:18px 0 0;padding:0;list-style:none}
 .ordered li{position:relative;padding-inline-start:40px;font-size:15.8px;color:var(--body)}
 .ordered li::before{counter-increment:o;content:counter(o);position:absolute;inset-inline-start:0;top:2px;width:26px;height:26px;border-radius:50%;background:#f7efe6;color:var(--copper-2);font-weight:700;font-size:13.5px;display:flex;align-items:center;justify-content:center}
 .ordered li strong{color:var(--ink);display:block;font-size:16px;margin-bottom:2px}
